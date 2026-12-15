@@ -329,3 +329,83 @@ img{
     color: #555;
     line-height: 1.4;
 }
+
+.footer{
+    background-color: #1a1a2e;
+    color: #fff;
+    padding-top: 50px;
+}
+
+.footer__container{
+    max-width: 1240px;
+    margin: o auto;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer__logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.footer__logo-img{
+    width: 32px;
+    height: 32px;
+}
+
+.footer__list{
+    display: flex;
+    gap: 28px;
+}
+
+.footer__link{
+    color: #ccc;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.footer__link:hover{
+    color: #fff;
+}
+
+.footer__actions{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer__phone{
+    font-size: 15px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.footer__btn{
+    background-color: #e91e63;
+    color: #fff;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.footer__btn:hover{
+    margin-top: 40px;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer__copy{
+    font-size: 14px;
+    color: #999;
+    text-align: center;
+}
