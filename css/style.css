@@ -331,9 +331,9 @@ img{
 }
 
 .footer{
-    background-color: #1a1a2e;
+    background-color: #1a2a44;
     color: #fff;
-    padding-top: 50px;
+    padding-top: 40px;
 }
 
 .footer__container{
@@ -344,20 +344,34 @@ img{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
+    gap: 30px;
 }
 
 .footer__logo{
     display: flex;
     align-items: center;
-    gap: 10px;
-    font-size: 18px;
-    font-weight: 700;
+    gap: 12px;
 }
 
 .footer__logo-img{
-    width: 32px;
-    height: 32px;
+    width: 36px;
+    height: 36px;
+}
+
+.footer__logo-info{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer__logo-text{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.footer__logo-desc{
+    font-size: 12px;
+    color: #a0aec0;
 }
 
 .footer__list{
@@ -366,7 +380,7 @@ img{
 }
 
 .footer__link{
-    color: #ccc;
+    color: #cbd5e0;
     font-size: 15px;
     transition: color 0.2s ease;
 }
@@ -385,27 +399,34 @@ img{
     font-size: 15px;
     font-weight: 500;
     color: #fff;
+    white-space: nowrap;
 }
 
 .footer__btn{
     background-color: #e91e63;
     color: #fff;
     border: none;
-    padding: 11px 20px;
+    padding: 10px 18px;
     border-radius: 6px;
     font-size: 14px;
+    font-weight: 500;
     cursor: pointer;
     transition: background-color 0.2s ease;
+    white-space: nowrap;
 }
 
 .footer__btn:hover{
-    margin-top: 40px;
-    padding: 20px 0;
+    background-color: #c2185b;
+}
+
+.footer__bottom{
+    margin-top: 30px;
+    padding: 16px 0;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .footer__copy{
-    font-size: 14px;
-    color: #999;
+    font-size: 13px;
+    color: #a0aec0;
     text-align: center;
 }
