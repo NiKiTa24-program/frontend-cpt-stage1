@@ -306,6 +306,46 @@ img{
     gap: 24px;
 }
 
+.promo{
+    padding: 40px 0 60px;
+}
+
+.promo-card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 280px;
+    display: block;
+}
+
+.promo-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.promo-card__content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 24px;
+    background: linear-gradient(to top, rgba(0,0,0,0.75), transparent);
+    color: #fff;
+}
+
+.promo-card__title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.promo-card__text {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
 .product-card{
     background-color: #fff;
     border-radius: 12px;
