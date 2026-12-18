@@ -35,15 +35,13 @@ img{
     max-width: 1240px;
     margin: 0 auto;
     padding: 0 20px;
-    
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
+    gap: 24px;
 }
 
 .header__logo{
-    font-size: 20px;
     display: flex;
     align-items: center;
     gap: 10px;
@@ -52,6 +50,8 @@ img{
     color: #111;
     letter-spacing: 0.5px;
     white-space: nowrap;
+    margin-right: 20px;
+    flex-shrink: 0;
 }
 
 .header__logo-img{
@@ -61,7 +61,7 @@ img{
 
 .header__list{
     display: flex;
-    gap: 25px;
+    gap: 18px;
 }
 
 .header__link{
@@ -77,26 +77,28 @@ img{
 .header__actions{
     display: flex;
     align-items: center;
-    gap: 22px;
+    gap: 16px;
+    flex-shrink: 0;
 }
 
 .header__phone{
-    font-size: 15px;
-    font-weight: 500;
-    color: #111;
+    font-size: 14px;
     white-space: nowrap;
 }
 
 .header__btn{
     background-color: #e91e63;
-    color: white;
+    color: #fff;
     border: none;
-    padding: 11px 20px;
     border-radius: 6px;
     font-size: 14px;
     font-weight: 500;
     cursor: pointer;
     transition: background-color 0.2s ease;
+
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 10px 16px;
 }
 
 .header__btn:hover{
@@ -108,6 +110,10 @@ img{
     font-weight: 500;
     color: #111;
     white-space: nowrap;
+}
+
+.header__nav{
+    margin-right: auto;
 }
 
 .hero{
@@ -314,8 +320,7 @@ img{
     position: relative;
     border-radius: 16px;
     overflow: hidden;
-    height: 280px;
-    display: block;
+    height: 260px;
 }
 
 .promo-card__img {
@@ -344,6 +349,15 @@ img{
 .promo-card__text {
     font-size: 14px;
     opacity: 0.9;
+}
+
+.promo__container{
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
 }
 
 .product-card{
@@ -494,7 +508,7 @@ img{
 
 .footer__container{
     max-width: 1240px;
-    margin: o auto;
+    margin: 0 auto;
     padding: 0 20px;
 
     display: flex;
