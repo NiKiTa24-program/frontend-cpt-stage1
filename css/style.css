@@ -175,12 +175,6 @@ img{
     background-color: #fff;
 }
 
-.hot__container{
-    max-width: 1240px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
 .hot__header{
     display: flex;
     align-items: center;
@@ -355,12 +349,6 @@ img{
     background-color: #fff;
 }
 
-.catalog__container{
-    max-width: 1240px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
 .catalog__title{
     font-size: 28px;
     font-weight: 700;
@@ -377,12 +365,6 @@ img{
 .stats{
     padding: 80px 0;
     background-color: #f7f7f7;
-}
-
-.stats__container{
-    max-width: 1240px;
-    margin: 0 auto;
-    padding: 0 20px;
 }
 
 .stats__title{
